@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 928" width="100%" role="img">
+<title>原码恢复余数除法流程图</title>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="680" height="928" fill="#ffffff"/>
+<ellipse cx="300" cy="36" rx="46" ry="18" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="300" y="36" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2C2C2A">开始</text>
+<rect x="180" y="68" width="240" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="92" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="500" fill="#0C447C">输入 X、Y（原码）</text>
+<text x="300" y="110" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#185FA5">各 1 位符号位 + 4 位数值位</text>
+<rect x="170" y="152" width="260" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="176" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="500" fill="#0C447C">Qs ← Xs ⊕ Ys，Rs ← Xs</text>
+<text x="300" y="194" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#185FA5">数值按绝对值相除 |X| ÷ |Y|</text>
+<rect x="180" y="236" width="240" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="258" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">R ← |X|（双符号位），i ← 0</text>
+<rect x="180" y="300" width="240" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="322" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">R ← R − |Y|（加 [−|Y|]补）</text>
+<polygon points="300,378 382,414 300,450 218,414" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="300" y="414" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#633806">R ≥ 0？</text>
+<rect x="445" y="392" width="150" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="520" y="414" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">上商 1</text>
+<rect x="190" y="496" width="220" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="514" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="500" fill="#0C447C">上商 0</text>
+<text x="300" y="532" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#185FA5">R ← R + |Y|（恢复余数）</text>
+<rect x="180" y="592" width="240" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="614" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">R 左移 1 位，i ← i + 1</text>
+<polygon points="300,640 382,676 300,712 218,676" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="300" y="676" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#633806">i = n+1？</text>
+<rect x="170" y="740" width="260" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="762" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">拼接符号：Q ← Qs.商，R ← Rs.余数</text>
+<rect x="200" y="806" width="200" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="828" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">输出商 Q、余数 R</text>
+<ellipse cx="300" cy="888" rx="46" ry="18" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="300" y="888" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2C2C2A">结束</text>
+<path d="M300 54 L300 68" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 124 L300 152" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 208 L300 236" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 280 L300 300" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 344 L300 378" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M382 414 L445 414" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="408" y="404" font-size="12" fill="#5F5E5A">是</text>
+<path d="M300 450 L300 496" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="312" y="476" font-size="12" fill="#5F5E5A">否</text>
+<path d="M520 436 L520 614 L420 614" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 552 L300 592" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 636 L300 640" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M218 676 L140 676 L140 322 L212 322" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="150" y="664" font-size="12" fill="#5F5E5A">是</text>
+<path d="M300 712 L300 740" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="312" y="732" font-size="12" fill="#5F5E5A">否</text>
+<path d="M300 784 L300 806" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 850 L300 870" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="300" y="918" text-anchor="middle" font-size="12" fill="#888780">说明：共做 n+1 次；最后一次不左移，若末位商 0 需恢复余数；小数余数再右移 n 位</text>
+</g>
+</svg>
