@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 908" width="100%" role="img">
+<title>原码一位乘法流程图</title>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="680" height="908" fill="#ffffff"/>
+<ellipse cx="300" cy="36" rx="46" ry="18" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="300" y="36" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2C2C2A">开始</text>
+<rect x="180" y="68" width="240" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="92" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="500" fill="#0C447C">输入 X、Y（原码）</text>
+<text x="300" y="110" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#185FA5">各 1 位符号位 + 4 位数值位</text>
+<rect x="180" y="152" width="240" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="176" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="500" fill="#0C447C">符号：Ps ← Xs ⊕ Ys</text>
+<text x="300" y="194" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#185FA5">数值按绝对值相乘 |X| × |Y|</text>
+<rect x="200" y="236" width="200" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="258" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">P ← 0，i ← 1</text>
+<polygon points="300,286 382,322 300,358 218,322" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="300" y="322" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#633806">Yi = 1？</text>
+<rect x="445" y="300" width="150" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="520" y="322" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">P ← P + |X|</text>
+<rect x="230" y="394" width="140" height="40" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="414" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">P ← P + 0</text>
+<rect x="200" y="468" width="200" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="490" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">P 逻辑右移 1 位</text>
+<rect x="220" y="536" width="160" height="40" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="556" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">i ← i + 1</text>
+<polygon points="300,594 382,630 300,666 218,630" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="300" y="630" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#633806">i ≤ n？</text>
+<rect x="180" y="698" width="240" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="720" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">积 ← Ps . P（拼接符号位）</text>
+<rect x="200" y="764" width="200" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="300" y="786" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#0C447C">输出 X · Y</text>
+<ellipse cx="300" cy="848" rx="46" ry="18" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="300" y="848" text-anchor="middle" dominant-baseline="central" font-size="13" fill="#2C2C2A">结束</text>
+<path d="M300 54 L300 68" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 124 L300 152" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 208 L300 236" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 280 L300 286" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M382 322 L445 322" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="408" y="312" font-size="12" fill="#5F5E5A">是</text>
+<path d="M300 358 L300 394" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="312" y="380" font-size="12" fill="#5F5E5A">否</text>
+<path d="M300 434 L300 468" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M520 344 L520 490 L400 490" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 512 L300 536" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 576 L300 594" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M218 630 L140 630 L140 322 L212 322" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="150" y="618" font-size="12" fill="#5F5E5A">是</text>
+<path d="M300 666 L300 698" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="312" y="686" font-size="12" fill="#5F5E5A">否</text>
+<path d="M300 742 L300 764" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M300 808 L300 830" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="300" y="886" text-anchor="middle" font-size="12" fill="#888780">说明：n 为数值位数，本实验 n = 4，共累加并右移 4 次</text>
+</g>
+</svg>
